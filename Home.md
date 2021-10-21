@@ -33,10 +33,8 @@
 ### Dev Enviroment
 - Build provided Virtual Box [OVA](https://drive.google.com/file/d/1uU5GY3Yn3FHR6LdVW8YLPNlf2GvUTb5x/view?usp=drivesdk)
 - Use VScode
-> - [Docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 > - [Python extension pack](https://marketplace.visualstudio.com/items?itemName=LeoJhonSong.python-extension-pack)
 > - [C++ extension pack](https://marketplace.visualstudio.com/items?itemName=franneck94.vscode-c-cpp-dev-extension-pack)
 > - [Remot containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 > - [Gitlens extension](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 > - [Gitgraph extension](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
-> - Error messages may apper when not using Docker image don't worry
