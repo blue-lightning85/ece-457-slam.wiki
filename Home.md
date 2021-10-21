@@ -4,7 +4,7 @@
 ### Software
 - Github
 - VScode
-- [Docker](https://www.youtube.com/watch?v=5RQbdMn04Oc)
+- Virtualbox
 ### Coding
 - [Camel](https://www.youtube.com/watch?v=vWfR0QrV4cY) case for C++
 - [Snake case](https://www.youtube.com/watch?v=vWfR0QrV4cY) for Python
@@ -31,7 +31,7 @@
 > - Ex. v0.1.2
 - Name production branches prod-vMajor.Minor.Patch
 ### Dev Enviroment
-- Build provided docker file
+- Build provided Virtual Box [OVA](https://drive.google.com/file/d/1uU5GY3Yn3FHR6LdVW8YLPNlf2GvUTb5x/view?usp=drivesdk)
 - Use VScode
 > - [Docker extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 > - [Python extension pack](https://marketplace.visualstudio.com/items?itemName=LeoJhonSong.python-extension-pack)
